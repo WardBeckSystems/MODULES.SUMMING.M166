@@ -19,7 +19,7 @@
    "M166/PINOUTS/19xx - M166 - 166-02-002 - ACTIVE SUMMING AMPLIFIER PLUG CONNECTIONS.pinout.json",
    "M166/PINOUTS/19xx - M166 - B 166-02-002 - M166 - ACTIVE SUMMING AMPLIFIER - PLUG CONNECTIONS.pinout.json"
   ],
-  "sheet": "Engineering/RTO-144/M166/M166.rto144.json",
+  "sheet": "WBSps.ca/Github.WardBeckSystems/MODULES/SUMMING/MODULES.SUMMING.M166/PINOUTS/M166.rto144.json",
   "sheet_agrees": "8 of 9"
  },
  "pins": [
